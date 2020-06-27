@@ -1,9 +1,9 @@
-void main() {
-int a;
-a = 1;
-printf("%d",++a);
-printf("%d",a++);
-}
+> void main() {
+> int a;
+> a = 1;
+> printf("%d",++a);
+> printf("%d",a++);
+> }
 
 ***
 
